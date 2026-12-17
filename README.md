@@ -7,8 +7,6 @@ Rainfall is expressed in millimetres per input interval, time in seconds, and di
 ## Folder structure
 
 ```text
-WIND_modular.ipynb
-README.md
 input/
     example.csv
 output/
@@ -19,6 +17,8 @@ wind_model/
     direct_runoff.py
     infiltration.py
     routing.py
+README.md
+WIND_modular.ipynb
 ```
 
 `WIND_modular.ipynb` contains the settings, parameters, simulation steps, and output export. The `wind_model` folder contains the process calculations.
